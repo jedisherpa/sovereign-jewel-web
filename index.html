@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Sovereign Jewel</title>
+    <meta
+      name="description"
+      content="An Igloo-inspired cinematic landing page concept themed from the Sovereign Jewel deck."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas class="starfield" id="starfield" aria-hidden="true"></canvas>
+    <div class="ambient-glow" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#hero" aria-label="Sovereign Jewel home">
+        <span class="brand-mark">SJ</span>
+        <span class="brand-copy">
+          <strong>Sovereign Jewel</strong>
+          <span>Immersive ownership story</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary">
+        <a href="#problem">Problem</a>
+        <a href="#vision">Vision</a>
+        <a href="#phases">Phases</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#ownership">Ownership</a>
+      </nav>
+
+      <a class="header-cta" href="#ownership">See the close</a>
+    </header>
+
+    <nav class="chapter-rail" aria-label="Section progress">
+      <a class="chapter-link is-active" href="#hero" data-section-link="hero">
+        <span class="chapter-index">01</span>
+        <span class="chapter-name">Arrival</span>
+      </a>
+      <a class="chapter-link" href="#problem" data-section-link="problem">
+        <span class="chapter-index">02</span>
+        <span class="chapter-name">Problem</span>
+      </a>
+      <a class="chapter-link" href="#vision" data-section-link="vision">
+        <span class="chapter-index">03</span>
+        <span class="chapter-name">Vision</span>
+      </a>
+      <a class="chapter-link" href="#phases" data-section-link="phases">
+        <span class="chapter-index">04</span>
+        <span class="chapter-name">Phases</span>
+      </a>
+      <a class="chapter-link" href="#architecture" data-section-link="architecture">
+        <span class="chapter-index">05</span>
+        <span class="chapter-name">Architecture</span>
+      </a>
+      <a class="chapter-link" href="#ownership" data-section-link="ownership">
+        <span class="chapter-index">06</span>
+        <span class="chapter-name">Ownership</span>
+      </a>
+    </nav>
+
+    <main class="story">
+      <section class="section hero-section" id="hero" data-section="hero">
+        <div class="section-shell hero-shell">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Inspired by the motion grammar of igloo.inc</p>
+            <h1>A sovereign AI site with crystal gravity.</h1>
+            <p class="section-intro">
+              This concept translates your deck into a cinematic one-pager:
+              floating navigation, glass panels, pinned storytelling, and the
+              dark gold-and-cyan atmosphere of the Sovereign Jewel.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#phases">Explore the journey</a>
+              <a class="button button-secondary" href="#architecture">Inspect the system</a>
+            </div>
+            <div class="stat-row">
+              <article class="stat-card">
+                <span class="stat-label">Timeline</span>
+                <strong>8-14 weeks</strong>
+              </article>
+              <article class="stat-card">
+                <span class="stat-label">Budget</span>
+                <strong>$2-5K</strong>
+              </article>
+              <article class="stat-card">
+                <span class="stat-label">Team</span>
+                <strong>1-3 devs</strong>
+              </article>
+              <article class="stat-card">
+                <span class="stat-label">Format</span>
+                <strong>Downloadable binary</strong>
+              </article>
+            </div>
+          </div>
+
+          <figure class="hero-stage tilt-frame reveal" data-tilt>
+            <div class="hero-stage-ring" aria-hidden="true"></div>
+            <div class="hero-stage-grid" aria-hidden="true"></div>
+            <img
+              src="./assets/vision-crystal.jpg"
+              alt="Luminous crystal container representing the Sovereign Jewel"
+            />
+            <figcaption>
+              A universe in a box, rendered as a web story instead of a slide deck.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="problem" data-section="problem">
+        <div class="section-shell split-shell">
+          <div class="section-copy reveal">
+            <p class="eyebrow">The Problem</p>
+            <h2>You do not own your AI if you only rent access to it.</h2>
+            <p class="section-intro">
+              The deck’s opening tension is strong, so the site keeps it blunt.
+              Hosted intelligence ships with hosted rules, hosted memory, and
+              hosted failure modes. Ownership means the stack, the defaults,
+              and the boundaries live with you.
+            </p>
+            <div class="bullet-grid">
+              <article class="glass-chip">
+                <span>01</span>
+                <strong>Opaque governance</strong>
+                <p>Rules live somewhere else, so accountability does too.</p>
+              </article>
+              <article class="glass-chip">
+                <span>02</span>
+                <strong>Borrowed memory</strong>
+                <p>State and vectors sit inside infrastructure you do not control.</p>
+              </article>
+              <article class="glass-chip">
+                <span>03</span>
+                <strong>Leased upgrades</strong>
+                <p>Every capability improvement depends on another vendor’s roadmap.</p>
+              </article>
+            </div>
+          </div>
+
+          <figure class="media-panel media-panel-problem tilt-frame reveal" data-tilt>
+            <img
+              src="./assets/problem-vault.jpg"
+              alt="Dark server vault pierced by a bright vertical beam"
+            />
+            <div class="media-shade"></div>
+            <div class="media-badge">You rent intelligence. You do not own it.</div>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="vision" data-section="vision">
+        <div class="section-shell split-shell split-shell-reverse">
+          <figure class="media-panel media-panel-vision tilt-frame reveal" data-tilt>
+            <img
+              src="./assets/vision-crystal.jpg"
+              alt="Crystal vessel holding a glowing internal AI world"
+            />
+            <div class="media-shade"></div>
+          </figure>
+
+          <div class="section-copy reveal">
+            <p class="eyebrow">The Vision</p>
+            <h2>A universe in a box.</h2>
+            <p class="section-intro">
+              Instead of a dashboard-first interface, the concept treats the
+              product like a contained world. The crystal becomes the recurring
+              object, and every scroll beat explains how sovereignty condenses
+              into something portable, ownable, and local-first.
+            </p>
+            <div class="feature-stack">
+              <article class="feature-card">
+                <h3>Self-contained binary</h3>
+                <p>One object, one artifact, one system boundary you can reason about.</p>
+              </article>
+              <article class="feature-card">
+                <h3>Sovereign defaults</h3>
+                <p>Constitution, validation, encryption, and memory begin inside your perimeter.</p>
+              </article>
+              <article class="feature-card">
+                <h3>Product as artifact</h3>
+                <p>The experience feels less like rented software and more like a held instrument.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section phase-section" id="phases" data-section="phases">
+        <div class="section-shell phase-shell">
+          <div class="phase-heading reveal">
+            <p class="eyebrow">Three Phases To Sovereignty</p>
+            <h2>The Seed, the Citadel, and the Monolith.</h2>
+            <p class="section-intro">
+              Igloo’s site works because it breaks a complex idea into clear,
+              cinematic chapters. This version uses your three-stage roadmap as
+              the narrative spine.
+            </p>
+          </div>
+
+          <div class="phase-grid">
+            <article class="phase-card reveal">
+              <div class="phase-card-top">
+                <span class="phase-kicker">Phase 1</span>
+                <strong>Minimal Fork</strong>
+              </div>
+              <img src="./assets/phase-seed.jpg" alt="Golden seed phase illustration" />
+              <ul>
+                <li>Fork AnythingLLM</li>
+                <li>Embed the constitution wrapper</li>
+                <li>Ship basic deliberation and vector gating</li>
+              </ul>
+              <span class="phase-meta">Weeks 1-2</span>
+            </article>
+
+            <article class="phase-card reveal">
+              <div class="phase-card-top">
+                <span class="phase-kicker">Phase 2</span>
+                <strong>Rust Security</strong>
+              </div>
+              <img src="./assets/phase-citadel.jpg" alt="Blue crystal security phase illustration" />
+              <ul>
+                <li>Rust FFI bridge and action validator</li>
+                <li>Encrypted vector database</li>
+                <li>Installer-led handoff into local sovereignty</li>
+              </ul>
+              <span class="phase-meta">Weeks 3-6</span>
+            </article>
+
+            <article class="phase-card reveal">
+              <div class="phase-card-top">
+                <span class="phase-kicker">Phase 3</span>
+                <strong>Encrypted Monolith</strong>
+              </div>
+              <img src="./assets/phase-monolith.jpg" alt="Monolithic crystal illustration" />
+              <ul>
+                <li>Pure Rust binary</li>
+                <li>Full FHE and Genesis Crystals</li>
+                <li>ZeroClaw, IronClaw, and NullClaw defaults</li>
+              </ul>
+              <span class="phase-meta">Weeks 7-14</span>
+            </article>
+          </div>
+
+          <figure class="phase-backdrop reveal">
+            <img
+              src="./assets/phases-journey.jpg"
+              alt="Three glowing objects connected in a journey path"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="architecture" data-section="architecture">
+        <div class="section-shell architecture-shell">
+          <div class="architecture-copy reveal">
+            <p class="eyebrow">Inside The Monolith</p>
+            <h2>The complete data journey becomes the centerpiece interaction.</h2>
+            <p class="section-intro">
+              The site should not explain the whole system with paragraphs. It
+              should stage the path, then let short, bright labels do the work.
+              This section is the closest translation of Igloo’s “3D object plus
+              guided UI” pattern into your deck’s architecture language.
+            </p>
+            <div class="architecture-steps">
+              <article class="step-card">
+                <span>01</span>
+                <strong>Golden Query</strong>
+                <p>User intent enters a governed perimeter instead of a public void.</p>
+              </article>
+              <article class="step-card">
+                <span>02</span>
+                <strong>Constitutional Gate</strong>
+                <p>Rust constraints define what may proceed and what must stop.</p>
+              </article>
+              <article class="step-card">
+                <span>03</span>
+                <strong>Deliberation</strong>
+                <p>Multi-agent reasoning happens inside the crystal instead of outside it.</p>
+              </article>
+              <article class="step-card">
+                <span>04</span>
+                <strong>Blue Response</strong>
+                <p>The answer is validated before it ever returns to the user.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="architecture-visuals">
+            <figure class="media-panel media-panel-architecture tilt-frame reveal" data-tilt>
+              <img
+                src="./assets/data-journey.jpg"
+                alt="Illustration of data moving through the monolith"
+              />
+              <div class="media-shade"></div>
+            </figure>
+
+            <div class="timeline-ribbon reveal">
+              <img src="./assets/timeline.jpg" alt="Timeline from seed to monolith" />
+              <div class="timeline-overlay">
+                <span>Testing MVP</span>
+                <span>Rust security</span>
+                <span>Full monolith</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section ownership-section" id="ownership" data-section="ownership">
+        <div class="ownership-backdrop" aria-hidden="true">
+          <img src="./assets/ownership.jpg" alt="" />
+        </div>
+        <div class="section-shell ownership-shell">
+          <div class="ownership-copy reveal">
+            <p class="eyebrow">Ownership</p>
+            <h2>This is yours.</h2>
+            <p class="section-intro">
+              Download it. Own it. The close should feel ceremonial, not
+              transactional. The interface opens into light, then leaves the
+              final message blunt: sovereignty is not a feature. It is the
+              architecture.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#hero">Restart the story</a>
+              <a class="button button-secondary" href="#problem">Review the case</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
